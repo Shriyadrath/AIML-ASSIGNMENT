@@ -1,0 +1,35 @@
+*Assignment (26/02/2026)* 
+*Assignment Name* : Data Doctor *Description* : Clean a dataset by handling missing values, removing duplicates, standardizing text, and explain why cleaning matters.
+ 
+import pandas as pd
+
+# Sample dataset loading
+df = pd.read_csv("mall_customers.csv")
+
+print("Original Dataset Shape:", df.shape)
+
+# Handling missing values
+df["Age"].fillna(df["Age"].mean(), inplace=True)
+df["Annual_Income"].fillna(df["Annual_Income"].median(), inplace=True)
+
+# Removing duplicate rows
+df = df.drop_duplicates()
+
+# Standardizing text (Gender column)
+df["Gender"] = df["Gender"].str.lower().str.strip()
+
+print("Cleaned Dataset Shape:", df.shape)
+
+print("\nPreview After Cleaning:")
+print(df.head())
+
+Why Data Cleaning Matters
+
+Data cleaning is an essential step before performing any analysis or building machine learning models. Missing values can lead to incorrect predictions, while duplicate records may bias the results. Inconsistent text formats can also create unnecessary categories during data processing. By cleaning the dataset, we ensure better data quality, improved model accuracy and more meaningful insights.
+
+Insights from Cleaning
+Filling missing values using mean or median helps preserve the dataset size instead of deleting useful records.
+Removing duplicates reduces redundancy and prevents over-representation of certain data points.
+Standardizing text ensures uniformity, which makes grouping and analysis easier.
+Clean data improves the performance of machine learning algorithms.
+Data preprocessing saves time during later stages of model building and evaluation.

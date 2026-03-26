@@ -1,0 +1,13 @@
+| Student ID | Student Name | Sleep Hours | Productivity Score |
+| ---------- | ------------ | ----------- | ------------------ |
+| 1          | Aarav        | 4.0         | 45                 |
+| 2          | Riya         | 5.0         | 52                 |
+| 3          | Kabir        | 6.0         | 60                 |
+| 4          | Meera        | 7.0         | 72                 |
+| 5          | Ishita       | 8.0         | 85                 |
+| 6          | Rohan        | 6.5         | 68                 |
+| 7          | Neha         | 7.5         | 80                 |
+| 8          | Aditya       | 5.5         | 58                 |
+| 9          | Sneha        | 8.5         | 88                 |
+| 10         | Karan        | 4.5         | 48                 |
+| 11         | Ananya       | 7.0         |                    |

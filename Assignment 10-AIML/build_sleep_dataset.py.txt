@@ -1,0 +1,39 @@
+*Assignment (03/03/2026)*
+ *Assignment Name* : Build Your First Dataset 
+*Description* : Create a dataset (e.g., study hours vs marks), identify features & labels, predict relationship.
+
+import pandas as pd
+import matplotlib.pyplot as plt
+from sklearn.linear_model import LinearRegression
+
+# Load dataset
+df = pd.read_csv("sleep_productivity_dataset.csv")
+
+X = df[["sleep_hours"]]
+y = df["productivity_score"]
+
+# Train model
+model = LinearRegression()
+model.fit(X, y)
+
+# Predictions
+df["predicted_score"] = model.predict(X)
+
+# Graph 1 → Sleep vs Productivity
+plt.figure()
+plt.scatter(df["sleep_hours"], df["productivity_score"])
+plt.plot(df["sleep_hours"], df["predicted_score"])
+plt.title("Sleep Hours vs Productivity")
+plt.xlabel("Sleep Hours")
+plt.ylabel("Productivity Score")
+plt.show()
+
+# Graph 2 → Actual vs Predicted
+plt.figure()
+plt.scatter(df["productivity_score"], df["predicted_score"])
+plt.title("Actual vs Predicted Productivity")
+plt.xlabel("Actual Score")
+plt.ylabel("Predicted Score")
+plt.show()
+
+print(df.head())

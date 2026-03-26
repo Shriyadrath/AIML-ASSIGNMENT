@@ -1,0 +1,16 @@
+Assignment: AI Around Me
+
+Artificial Intelligence has become a part of my daily routine even without me realising it. Many applications that I use regularly are powered by AI and Machine Learning to make tasks faster and more personalised. Some of them are:
+
+1.Google Maps – It suggests the fastest route and predicts traffic using ML models trained on past travel data and real-time user location patterns.
+2.YouTube Recommendations – The videos shown on my homepage are based on my watch history and preferences, where ML algorithms learn what type of content I like.
+3.Instagram Feed – AI decides which posts and reels to show me first by analysing my interactions like likes, shares and viewing time.
+4.Google Assistant – It understands my voice commands using speech recognition models and improves accuracy as it learns from more voice data.
+5.Amazon / Flipkart Suggestions – These apps recommend products based on my previous searches and purchases using recommendation systems.
+6.Email Spam Filter (Gmail) – ML models classify emails as spam or important by learning from patterns in millions of emails.
+7.Netflix Recommendations – It suggests movies and shows by analysing my viewing behaviour and comparing it with similar users.
+8.Swiggy / Zomato Delivery Time Prediction – AI predicts delivery time using factors like distance, restaurant preparation speed and traffic conditions.
+9.Phone Face Unlock – AI uses computer vision models to recognise my facial features and unlock the device securely.
+10.Keyboard Autocorrect & Suggestions – ML predicts the next word or corrects spelling mistakes based on common language patterns and my typing history.
+
+In conclusion, AI is deeply integrated into everyday applications and continuously learns from user data to provide smarter and more personalised experiences.

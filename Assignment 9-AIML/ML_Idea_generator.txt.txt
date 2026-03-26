@@ -1,0 +1,37 @@
+*Assignment (02/03/2026)*
+ *Assignment Name* : ML Idea Generator 
+*Description* : Suggest ML problems in college, healthcare, shopping and describe input → output.Assignment: ML Idea Generator
+
+Machine Learning can be applied to solve many real-life problems across different domains. By analysing patterns in data, ML systems can make predictions, recommendations and automate decision-making. Some interesting ML problem ideas in various areas are described below.
+
+1. College – Student Performance Predictor
+
+In a college environment, ML can be used to predict student academic performance.
+Input: Attendance records, previous marks, assignment scores, participation level.
+Output: Predicted grade or risk level (low, medium, high) of failing a subject.
+
+This can help teachers provide early support to students who may need extra guidance.
+
+2. Healthcare – Disease Risk Detection System
+
+Machine Learning can assist doctors by identifying possible disease risks.
+Input: Patient data such as age, medical history, lifestyle habits and lab test results.
+Output: Probability of developing a specific disease like diabetes or heart issues.
+
+Such systems can support preventive healthcare and timely medical intervention.
+
+3. Shopping – Personalized Product Recommendation
+
+E-commerce platforms can use ML to improve customer experience.
+Input: User browsing history, purchase behaviour, product ratings and search queries.
+Output: List of recommended products that match customer interests.
+
+This helps users discover relevant items quickly and increases customer satisfaction.
+
+4. Campus Facility Management – Smart Energy Usage Predictor
+
+ML can optimize electricity usage in college buildings.
+Input: Time of day, classroom occupancy, weather conditions and past energy consumption.
+Output: Predicted energy demand and suggestions to reduce wastage.
+
+This can make campuses more sustainable and cost-efficient.

@@ -1,0 +1,55 @@
+*Assignment (19/02/2026)*
+*Assignment Name* : Student Data Manager
+*Description* : Store data for 5 students using dictionaries, print topper, class average, and assign grades.
+
+# Enhanced Student Data Manager
+
+students = [
+    {"name": "Aarav", "marks": 85},
+    {"name": "Diya", "marks": 92},
+    {"name": "Rohan", "marks": 76},
+    {"name": "Meera", "marks": 88},
+    {"name": "Kabir", "marks": 69}
+]
+
+total = 0
+
+# Grade + Remark Assignment
+for student in students:
+    marks = student["marks"]
+    total += marks
+
+    if marks >= 90:
+        grade = "A"
+        remark = "Excellent Performance"
+    elif marks >= 75:
+        grade = "B"
+        remark = "Very Good"
+    elif marks >= 60:
+        grade = "C"
+        remark = "Good"
+    else:
+        grade = "D"
+        remark = "Needs Improvement"
+
+    student["grade"] = grade
+    student["remark"] = remark
+
+# Class Average
+average = total / len(students)
+
+# Topper
+topper = max(students, key=lambda x: x["marks"])
+
+# Output
+print("----- Student Report -----\n")
+
+for student in students:
+    print("Name:", student["name"])
+    print("Marks:", student["marks"])
+    print("Grade:", student["grade"])
+    print("Remark:", student["remark"])
+    print("-------------------------")
+
+print("\nClass Average:", average)
+print("Topper:", topper["name"], "with", topper["marks"], "marks")

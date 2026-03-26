@@ -1,0 +1,34 @@
+*Assignment (20/02/2026)*
+*Assignment Name* : NumPy Speed Test
+*Description* : Compare Python lists vs NumPy arrays with 1M numbers, measure execution time, write 3 observations.
+
+import time
+import numpy as np
+
+# Creating Python list with 1 million numbers
+py_list = list(range(1000000))
+
+# Creating NumPy array with 1 million numbers
+np_array = np.arange(1000000)
+
+# Python list operation timing
+start_time = time.time()
+py_result = [x * 2 for x in py_list]
+end_time = time.time()
+
+python_time = end_time - start_time
+
+# NumPy array operation timing
+start_time = time.time()
+np_result = np_array * 2
+end_time = time.time()
+
+numpy_time = end_time - start_time
+
+print("Python List Time:", python_time)
+print("NumPy Array Time:", numpy_time)
+
+Observations
+The NumPy array operation executed much faster compared to the Python list because NumPy performs vectorized operations internally.
+Python lists process elements one by one using loops, while NumPy handles computations in a more optimized and memory-efficient way.
+NumPy is more suitable for large-scale numerical and machine learning tasks where performance and speed are important.

@@ -1,0 +1,28 @@
+*Assignment (28/02/2026)* 
+*Assignment Name* : Storytelling with Graphs *Description* : Create bar chart, pie chart, histogram and write a short data story explaining trends.
+
+import pandas as pd
+import matplotlib.pyplot as plt
+
+# Load dataset
+df = pd.read_csv("mall_customers.csv")
+
+# Bar Chart - Average Spending Score by Gender
+avg_spending = df.groupby("Gender")["Spending_Score"].mean()
+avg_spending.plot(kind="bar")
+plt.title("Average Spending Score by Gender")
+plt.ylabel("Spending Score")
+plt.show()
+
+# Pie Chart - Gender Distribution
+gender_count = df["Gender"].value_counts()
+gender_count.plot(kind="pie", autopct="%1.1f%%")
+plt.title("Customer Gender Distribution")
+plt.ylabel("")
+plt.show()
+
+# Histogram - Age Distribution
+df["Age"].plot(kind="hist", bins=5)
+plt.title("Age Distribution of Customers")
+plt.xlabel("Age")
+plt.show()
