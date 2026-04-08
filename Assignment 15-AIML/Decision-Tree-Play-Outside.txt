@@ -1,0 +1,32 @@
+*Assignment (12/03/2026)* 
+*Assignment Name* : Decision Tree on Paper
+ *Description* : Draw a decision tree predicting whether you should play outside.
+
+Decision Tree: Should I Play Outside?
+Decision Trees are Machine Learning models that make decisions based on a sequence of conditions. In this activity, I designed a simple real-life decision tree to predict whether I should play outside based on factors such as weather, homework status and time availability.
+
+Decision Factors:
+To make this decision, I considered the following inputs:
+Weather condition (Sunny / Rainy / Cloudy)
+Whether my homework is completed
+Free time available
+These factors influence the final decision of going outside to play.
+ 
+DECISION TREE STRUCTURE:
+Is Weather Good?
+│
+├── No (Rainy)
+│      → Do NOT Play Outside
+│
+└── Yes (Sunny / Cloudy)
+       │
+       ├── Homework Completed?
+       │       │
+       │       ├── No → Finish Homework First
+       │       │
+       │       └── Yes
+       │              │
+       │              ├── Enough Free Time?
+       │              │       │
+       │              │       ├── Yes → Play Outside
+       │              │       └── No → Stay Home

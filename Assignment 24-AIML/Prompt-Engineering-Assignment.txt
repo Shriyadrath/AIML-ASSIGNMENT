@@ -1,0 +1,49 @@
+Assignment (30/03/2026) 
+Assignment Name : Prompt Engineer 
+Description : Write prompts for resume, business idea, study plan and compare weak vs strong prompts.
+
+Introduction:
+Prompt engineering is the process of designing clear and structured inputs to get better responses from AI models. A well-written prompt helps the model understand the task more accurately, while a vague prompt may lead to incomplete or generic outputs. In this task, I created prompts for different use cases and compared weak and strong versions to understand the difference.
+
+1. Resume Generation
+
+Weak Prompt:
+“Make a resume for me.”
+
+Strong Prompt:
+“Create a professional resume for a computer science student with skills in Python, Machine Learning and data analysis. Include sections for education, skills, projects and internships. Keep the tone formal and concise.”
+
+Observation:
+The weak prompt lacks details, while the strong prompt provides clear instructions about structure, skills and tone, resulting in a more useful output.
+
+2. Business Idea
+
+Weak Prompt:
+“Give me a business idea.”
+
+Strong Prompt:
+“Suggest a unique business idea for college students that requires low investment and uses technology. Explain the idea, target audience and potential benefits.”
+
+Observation:
+The strong prompt narrows down the context and expectations, making the response more practical and relevant.
+
+3.Study Plan
+
+Weak Prompt:
+“Help me study.”
+
+Strong Prompt:
+“Create a 7-day study plan for learning Python basics, including topics, daily goals and practice exercises. The plan should be beginner-friendly and easy to follow.”
+
+Observation:
+The strong prompt defines duration, subject and structure, leading to a clear and actionable plan.
+
+4.General Insight
+From these examples, it is clear that strong prompts include:
+Clear context
+Specific requirements
+Defined output format
+Relevant constraints
+
+Conclusion:
+This activity helped me understand that the quality of AI responses depends heavily on how the prompt is designed. By providing clear and detailed instructions, it is possible to guide the model to generate more accurate and meaningful outputs.

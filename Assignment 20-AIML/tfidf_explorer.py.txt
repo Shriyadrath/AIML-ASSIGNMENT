@@ -1,0 +1,28 @@
+from sklearn.feature_extraction.text import TfidfVectorizer
+import pandas as pd
+
+# Sample documents
+documents = [
+    "I love watching movies and exploring new films",
+    "Movies are a great source of entertainment and relaxation",
+    "Machine learning is transforming modern technology",
+    "Artificial intelligence and machine learning are closely related",
+    "Technology is evolving rapidly with new innovations"
+]
+
+# Apply TF-IDF
+vectorizer = TfidfVectorizer()
+tfidf_matrix = vectorizer.fit_transform(documents)
+
+# Convert to DataFrame
+feature_names = vectorizer.get_feature_names_out()
+df = pd.DataFrame(tfidf_matrix.toarray(), columns=feature_names)
+
+print("TF-IDF Matrix:\n")
+print(df)
+
+# Find top word in each document
+print("\nTop Keywords:\n")
+for i, doc in enumerate(df.values):
+    top_index = doc.argmax()
+    print(f"Document {i+1}: {feature_names[top_index]}")

@@ -1,0 +1,31 @@
+Assignment (19/03/2026) 
+Assignment Name : Mini Project Proposal  
+Description : Submit a 1-page proposal with problem, dataset, algorithm, expected output.
+
+Problem Statement:
+In today’s fast-paced lifestyle, many people struggle to maintain a balance between health, productivity and daily habits. Factors like sleep, screen time and activity levels directly affect overall well-being, but most people are not aware of how these habits impact them.
+
+The aim of this project is to build a Machine Learning based system that analyses daily lifestyle patterns and provides personalized recommendations to improve productivity and health.
+
+Dataset Description:
+The dataset will include lifestyle-related features such as:
+1.Sleep hours per day
+2.Screen time usage
+3.Physical activity level
+4.Study or work hours
+5.Daily routine consistency
+
+The target output can be a wellness or productivity score, which represents how balanced a person’s lifestyle is.
+The dataset can be collected using surveys or created as a structured sample dataset for experimentation.
+
+Algorithm Selection:
+For this project, algorithms such as Linear Regression or Decision Tree can be used to understand the relationship between lifestyle factors and productivity score.
+Regression can help predict numerical scores, while Decision Trees can help in generating rule-based recommendations, making the system easier to interpret.
+
+Expected Output:
+The system will predict a user’s productivity or wellness score based on their daily habits. In addition, it will provide simple suggestions such as:
+1.Improve sleep duration
+2.Reduce screen time
+3.Increase physical activity
+
+The output can be shown in the form of a score along with short recommendations, making it useful for everyday decision-making.

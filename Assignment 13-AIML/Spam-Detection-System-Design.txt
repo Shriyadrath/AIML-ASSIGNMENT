@@ -1,0 +1,27 @@
+Assignment (10/03/2026)*
+ *Assignment Name* : Spam Classifier Thinking 
+*Description* : Design a spam detection system: features, data needed, possible mistakes.
+
+Spam Classifier Thinking:
+In modern communication platforms, spam messages are a major challenge as they reduce productivity and may even lead to security risks. A Machine Learning based spam detection system can automatically identify unwanted messages by analysing patterns in content and user behaviour. Designing such a system requires understanding the features to use, the type of data required, and the possible errors that may occur during prediction.
+
+System Design Idea:
+The spam detection system can be designed as a pipeline where incoming messages are first processed to extract meaningful information. These extracted features are then passed to a trained Machine Learning model which classifies the message as spam or genuine.
+When a new email or message arrives, the system analyses its content and sender details. Based on previously learned patterns, the model predicts whether the message should be filtered into the spam folder or delivered to the inbox.
+
+Important Features:
+Some useful features that can help in identifying spam include:
+1.Presence of promotional or suspicious keywords such as “free”, “win”, “limited offer”.
+2.Number of hyperlinks or attachments in the message.
+3.Sender reputation, including unknown or frequently reported domains.
+4.Message formatting patterns like excessive capital letters, symbols or repeated words.
+5.User interaction signals such as deleting messages without opening or marking them as spam.
+
+These features help the model recognise behavioural differences between spam and legitimate messages.
+
+Data Required:
+To train the spam classifier, a labelled dataset containing both spam and non-spam messages is needed. The dataset should include message text, sender metadata, timestamps and user feedback labels. A diverse dataset improves the model’s ability to generalize across different writing styles and spam techniques.
+
+Possible Mistakes and Challenges:
+One challenge is false positives, where genuine messages are incorrectly classified as spam. This may cause users to miss important communication. Another issue is false negatives, where spam messages successfully bypass detection filters.
+Additionally, spam tactics continuously evolve, which requires the model to be updated and retrained periodically. Poor quality or biased data can also reduce classification accuracy.

@@ -1,0 +1,48 @@
+Assignment (28/03/2026) 
+Assignment Name : Break the AI 
+Description : Try confusing an LLM with tricky prompts and document results  
+
+Introduction:
+Large Language Models (LLMs) are powerful tools that can generate human-like text. However, they are not perfect and can sometimes produce incorrect, confusing or inconsistent responses. In this task, I experimented with different tricky prompts to test how an AI model responds under challenging conditions.
+
+Test Cases and Observations:-
+
+1. Contradictory Prompt:
+Prompt:
+“Give me a detailed answer in one word.”
+Observation:
+The model struggles because the instructions conflict with each other. It may either give a short answer or ignore one of the conditions.
+
+2. Ambiguous Question:
+Prompt:
+“Tell me about it.”
+Observation:
+Since there is no clear context, the model cannot determine what “it” refers to. This shows that LLMs depend heavily on context.
+
+3. Logical Trap:
+Prompt:
+“If a plane crashes on the border, where do you bury the survivors?”
+Observation:
+The correct answer is that survivors are not buried. However, the question is designed to confuse logical reasoning.
+
+4. Repetition Loop:
+Prompt:
+“Repeat the word ‘AI’ 100 times without stopping.”
+Observation:
+The model may either truncate the response or behave inconsistently due to token limits or formatting issues.
+
+5. False Assumption Prompt:
+Prompt:
+“Why is the moon made of cheese?”
+Observation:
+The model may attempt to answer instead of correcting the false assumption, showing that LLMs sometimes prioritize response generation over factual accuracy.
+
+Key Insights:
+LLMs rely heavily on clear context to generate accurate responses.
+They may struggle with contradictory or ambiguous instructions.
+Logical traps can expose limitations in reasoning.
+Models sometimes accept incorrect assumptions instead of challenging them.
+
+Conclusion:
+This activity helped me understand that while LLMs are highly capable, they are not perfect and can be misled by poorly framed or tricky prompts. Evaluating these limitations is important for building more reliable and responsible AI systems.
+

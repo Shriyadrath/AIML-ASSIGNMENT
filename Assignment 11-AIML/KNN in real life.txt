@@ -1,0 +1,18 @@
+*Assignment (07/03/2026)* 
+*Assignment Name* : KNN in Real Life 
+*Description* : Explain Netflix-like recommendations using KNN and create a small similarity example.
+
+Assignment: KNN in Real Life
+
+Machine Learning recommendation systems are widely used in platforms like Netflix to suggest movies and shows based on user preferences. One simple technique that can explain such recommendations is the K-Nearest Neighbours (KNN) algorithm.
+KNN works by identifying users or items that are most similar to a given user’s behaviour. Instead of making complex assumptions, it simply looks at the “nearest” data points and uses their patterns to make predictions or suggestions.
+
+Netflix-Like Recommendation Idea
+
+In a streaming platform, users watch and rate different movies. If two users have similar viewing habits, the system assumes they may enjoy similar content.
+Input:
+User ratings for different movies.
+Output:
+Recommended movies based on ratings of similar users.
+
+For example, if User A and User B both like action and thriller movies, and User B watches a new thriller movie, the system may recommend that movie to User A.

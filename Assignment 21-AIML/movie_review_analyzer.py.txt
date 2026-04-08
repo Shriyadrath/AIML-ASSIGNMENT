@@ -1,0 +1,50 @@
+Assignment (26/03/2026) 
+Assignment Name : Movie Review Analyzer 
+Description : Build a simple sentiment analyzer and test on 5 reviews.
+
+from sklearn.feature_extraction.text import CountVectorizer
+from sklearn.naive_bayes import MultinomialNB
+
+# Training data
+reviews = [
+    "This movie was amazing and very enjoyable",
+    "I loved the acting and the story",
+    "The film was boring and too slow",
+    "Worst movie I have ever watched",
+    "It was a fantastic and exciting experience"
+]
+
+labels = ["positive", "positive", "negative", "negative", "positive"]
+
+# Convert text to numerical form
+vectorizer = CountVectorizer()
+X = vectorizer.fit_transform(reviews)
+
+# Train model
+model = MultinomialNB()
+model.fit(X, labels)
+
+# Test reviews
+test_reviews = [
+    "The movie was really amazing",
+    "I did not like the film",
+    "It was boring and dull",
+    "Fantastic storyline and great acting",
+    "Worst experience ever"
+]
+
+test_X = vectorizer.transform(test_reviews)
+predictions = model.predict(test_X)
+
+# Output results
+for review, sentiment in zip(test_reviews, predictions):
+    print(f"Review: {review}")
+    print(f"Sentiment: {sentiment}")
+    print()
+
+Sample Output:
+“The movie was really amazing” → Positive
+“I did not like the film” → Negative
+“It was boring and dull” → Negative
+“Fantastic storyline and great acting” → Positive
+“Worst experience ever” → Negative

@@ -1,0 +1,29 @@
+Assignment (27/03/2026) 
+Assignment Name : Semantic Meaning 
+Description : Find 5 word pairs and explain semantic similarity.  
+
+Introduction:
+Semantic similarity refers to how closely related the meanings of two words are. In Natural Language Processing (NLP), understanding semantic relationships helps machines interpret language more effectively. In this task, I explored five word pairs and analysed their level of similarity based on meaning and context.
+
+Word Pair Analysis:
+1. Happy – Joyful
+These words have very similar meanings and are often used interchangeably. Both describe a positive emotional state, so they have high semantic similarity.
+
+2. Car – Vehicle
+A car is a type of vehicle, so these words are related but not identical. This represents a hierarchical relationship, where one word is a subset of the other.
+
+3. Teacher – Guide
+These words are not exactly the same, but they share a similar role in helping or instructing others. This shows moderate semantic similarity based on function.
+
+4. Hot – Cold
+These words are opposites in meaning. They are semantically related but in a contrasting way, showing low similarity but strong relationship (antonyms).
+
+5. Phone – Communication
+A phone is a tool used for communication, so the relationship is indirect. This represents contextual similarity, where the words are connected through usage.
+
+Explanation:
+Semantic similarity can be based on different relationships such as synonymy (same meaning), hierarchy (category-based), functionality or even contrast. Understanding these relationships is important for tasks like search engines, chatbots and recommendation systems.
+
+Conclusion:
+This activity helped me understand that words can be related in multiple ways, not just by having the same meaning. Semantic understanding is a key aspect of NLP and plays an important role in improving how machines process human language.
+

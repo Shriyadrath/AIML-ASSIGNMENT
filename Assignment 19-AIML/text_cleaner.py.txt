@@ -1,0 +1,45 @@
+Assignment (21/03/2026) 
+Assignment Name : Build a Text Cleaner 
+Description : Write code to remove punctuation, lowercase text, remove stopwords and test it.
+
+import string
+
+# Basic stopwords list (can be expanded)
+stopwords = ["is", "the", "and", "in", "to", "of", "a", "for", "on", "with", "this", "that"]
+
+def clean_text(text):
+    # Convert to lowercase
+    text = text.lower()
+    
+    # Remove punctuation
+    text = text.translate(str.maketrans('', '', string.punctuation))
+    
+    # Tokenization (split into words)
+    words = text.split()
+    
+    # Remove stopwords
+    cleaned_words = [word for word in words if word not in stopwords]
+    
+    # Join words back
+    cleaned_text = " ".join(cleaned_words)
+    
+    return cleaned_text
+
+# Test sentence
+sample_text = "OMG!!! This is the BEST movie, and I loved it so much!!! "
+
+cleaned = clean_text(sample_text)
+
+print("Original Text:")
+print(sample_text)
+
+print("\nCleaned Text:")
+print(cleaned)
+
+Output Example
+Original Text:
+OMG!!! This is the BEST movie, and I loved it so much!!!
+
+Cleaned Text:
+omg best movie i loved it so much
+

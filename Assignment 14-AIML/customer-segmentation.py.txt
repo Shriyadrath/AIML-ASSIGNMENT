@@ -1,0 +1,26 @@
+*Assignment (11/03/2026)*
+ *Assignment Name* : Customer Segmentation 
+*Description* : Perform K-Means clustering on a mall dataset and describe customer groups.    
+
+import pandas as pd
+from sklearn.cluster import KMeans
+import matplotlib.pyplot as plt
+
+# Sample Mall Dataset
+data = {
+    "Annual_Income": [15,16,17,18,19,20,21,22,23,24,60,62,64,65,68],
+    "Spending_Score": [39,81,6,77,40,76,94,3,72,14,65,70,68,75,80]
+}
+
+df = pd.DataFrame(data)
+
+# Apply KMeans
+kmeans = KMeans(n_clusters=3, random_state=42)
+df["Cluster"] = kmeans.fit_predict(df[["Annual_Income","Spending_Score"]])
+
+# Plot Clusters
+plt.scatter(df["Annual_Income"], df["Spending_Score"], c=df["Cluster"])
+plt.xlabel("Annual Income")
+plt.ylabel("Spending Score")
+plt.title("Customer Segmentation")
+plt.show()

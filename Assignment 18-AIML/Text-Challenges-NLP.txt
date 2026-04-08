@@ -1,0 +1,45 @@
+Assignment (20/03/2026) 
+Assignment Name : Text Challenges 
+Description :Collect 20 messy sentences and identify slang, emojis, typos; explain preprocessing needed.  
+
+Messy Sentences Dataset:
+1.omg this movie was sooo gud 😭🔥
+2.idk why u didnt reply ystrday
+3.brooo that match was littt 🔥🔥
+4.i canttt believe this happened lol
+5.plzz send me the notes asap
+6.this food is yummyyy 😋
+7.wt r u doin rn?
+8.hahaha that was too funny 😂😂
+9.im sooo tireddd today
+10.thx for ur help!!!
+11.why u always lateee 😭
+12.lets meet tmrow at 5?
+13.i luv this song sm ❤️
+14.omg exam was sooo tough 😵
+15.cant talk now, call u l8r
+16.this app is glitchyyyy
+17.u gotta try this fr!!!
+18.im not feeling gud today
+19.that was epiccc bro 🔥
+20.okk byeee take careee
+
+Identified Issues:
+From the above sentences, the following problems can be observed:
+Slang words: omg, idk, bro, luv, thx, fr
+Short forms: u, r, tmrow, l8r
+Typos / repeated letters: sooo, littt, tireddd, glitchyyyy
+Emojis: 😭🔥😂😋❤️
+Informal tone: lack of punctuation and grammar
+
+These issues make it difficult for Machine Learning models to interpret the actual meaning of the text.
+
+Preprocessing Required:
+To make this data usable for ML/NLP models, the following preprocessing steps are needed:
+Lowercasing: Convert all text to lowercase for consistency
+Removing emojis: Replace emojis with text meaning or remove them
+Expanding slang: Convert “idk” → “I don’t know”, “u” → “you”
+Removing repeated characters: “sooo” → “so”
+Spelling correction: Fix words like “gud” → “good”
+Tokenization: Break sentences into individual words
+Stopword removal (optional): Remove unnecessary words like “is”, “the”

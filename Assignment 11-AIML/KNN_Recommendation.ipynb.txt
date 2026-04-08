@@ -1,0 +1,20 @@
+from sklearn.neighbors import NearestNeighbors
+import numpy as np
+
+# Movie rating dataset (rows = users, columns = movies)
+ratings = np.array([
+    [5, 4, 0, 1],   # User 1
+    [4, 5, 1, 0],   # User 2
+    [0, 1, 5, 4],   # User 3
+    [1, 0, 4, 5]    # User 4
+])
+
+# KNN Model
+model = NearestNeighbors(n_neighbors=2, metric='euclidean')
+model.fit(ratings)
+
+# Find similar users to User 1
+distances, indices = model.kneighbors([ratings[0]])
+
+print("Similar Users to User 1:", indices)
+print("Distances:", distances)
