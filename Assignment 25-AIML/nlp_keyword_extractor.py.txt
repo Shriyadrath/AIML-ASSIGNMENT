@@ -1,0 +1,32 @@
+*Assignment (03/04/2026)*
+ *Assignment Name* : NLP Mini App 
+*Description* : Build a chatbot, fake news detector, or keyword extractor.
+
+
+
+from sklearn.feature_extraction.text import TfidfVectorizer
+
+text = [
+    "Machine learning helps computers learn from data and make intelligent decisions."
+]
+
+vectorizer = TfidfVectorizer(stop_words='english')
+tfidf = vectorizer.fit_transform(text)
+
+words = vectorizer.get_feature_names_out()
+scores = tfidf.toarray()[0]
+
+keywords = sorted(zip(words, scores), key=lambda x: x[1], reverse=True)
+
+print("Top Keywords:")
+for word, score in keywords[:5]:
+    print(word)
+
+Sample Output
+
+Top Keywords:
+machine
+learning
+computers
+data
+intelligent
